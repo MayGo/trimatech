@@ -127,7 +127,7 @@ export const plugins: readonly Plugin[] = [
         slug: 'city-builder',
         name: 'City Builder',
         assetId: 136382184501618,
-        version: '1.5',
+        version: '1.21',
         demoPlaceId: null,
         devForumLink: null,
         docsLink: 'https://docs.trimatech.dev/city-builder/',
